@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InnerVoice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>💭 InnerVoice</h1>
+    <p>Share your thoughts anonymously with the world...</p>
+  </header>
+
+  <hr>
+
+  <!-- ACTION SECTION -->
+  <section>
+    <h2>Write a Thought</h2>
+
+    <button onclick="toggleMode()">🌗 Toggle Mode</button>
+
+    <br><br>
+
+    <textarea id="thoughtInput" placeholder="What's on your mind?" rows="5" cols="50"></textarea>
+
+    <br><br>
+
+    <button id="postBtn">Post Thought</button>
+  </section>
+
+  <hr>
+
+  <!-- FEED SECTION -->
+  <section>
+    <h2>🌍 Thoughts Feed</h2>
+
+    <div id="feed">
+
+      <!-- Example post (for layout preview only) -->
+      <div>
+        <p><strong>Anonymous:</strong> Sometimes I feel like giving up, but I keep going.</p>
+      </div>
+
+      <div>
+        <p><strong>Anonymous:</strong> Life is hard, but I believe things will get better.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 InnerVoice</p>
+    <p>You are not alone ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

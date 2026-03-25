@@ -1,0 +1,76 @@
+/* RESET SOME DEFAULT STYLES */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* DARK MODE (DEFAULT) */
+body {
+  background: #0f172a;
+  color: white;
+}
+
+/* LIGHT MODE */
+body.light {
+  background: #f1f5f9;
+  color: black;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+/* SECTIONS */
+section {
+  width: 80%;
+  margin: auto;
+  margin-top: 20px;
+}
+
+/* TEXTAREA */
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  resize: none;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* FEED POSTS */
+#feed div {
+  background: #1e293b;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+/* LIGHT MODE POSTS */
+body.light #feed div {
+  background: #e2e8f0;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  font-size: 14px;
+  opacity: 0.7;
+}
